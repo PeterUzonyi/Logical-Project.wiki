@@ -19,7 +19,7 @@ Egy feladvány akkor tekinthető megoldottnak, ha a fehér négyzetekből álló
   <img width="419" height="83" alt="Tablazat" src="https://github.com/user-attachments/assets/6851a9bb-41db-41a1-a49f-a81d55899ffa" />
 * Tegyétek mindkét paklit képpel lefordítva az asztal közepére. Húzzatok mindkét pakliból 4-4 feladványt, és tegyétek azokat képpel felfelé a paklijuk mellé egy-egy sorba.
 * Tegyétek az összes alkatrészt az asztalra, hogy mindenki elérhesse: ez lesz a tartalék.
-* Minden játékos vegyen magához egy 1. és egy 2. szintű alkatrészt a tartalékból (minden alkatrész akkor szintű, ahány kis négyzetből áll).
+* Minden játékos vegyen magához egy 1. és egy 2. szintű alkatrészt a tartalékból (minden alkatrész akkora szintű, ahány kis négyzetből áll).
 
 ## A JÁTÉK MENETE
 A kezdőjátékos kezd, majd a többiek az óramutató járásának irányában kerülnek sorra. Amikor sorra kerülsz, 3 akciót hajthatsz végre. A következő akciók közül választhatsz (egy akciót akár többször is végrehajthatsz):

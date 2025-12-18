@@ -16,7 +16,9 @@ Egy feladvány akkor tekinthető megoldottnak, ha a fehér négyzetekből álló
 
 ## ELŐKÉSZÜLETEK
 * Az összes fehér feladványból állítsatok össze egy fehér feladványpaklit. Ezután állítsátok össze a fekete feladványpaklit a lenti táblázat alapján:
-  <img width="419" height="83" alt="Tablazat" src="https://github.com/user-attachments/assets/6851a9bb-41db-41a1-a49f-a81d55899ffa" />
+
+<img width="419" height="83" alt="Tablazat" src="https://github.com/user-attachments/assets/6851a9bb-41db-41a1-a49f-a81d55899ffa" />
+
 * Tegyétek mindkét paklit képpel lefordítva az asztal közepére. Húzzatok mindkét pakliból 4-4 feladványt, és tegyétek azokat képpel felfelé a paklijuk mellé egy-egy sorba.
 * Tegyétek az összes alkatrészt az asztalra, hogy mindenki elérhesse: ez lesz a tartalék.
 * Minden játékos vegyen magához egy 1. és egy 2. szintű alkatrészt a tartalékból (minden alkatrész akkora szintű, ahány kis négyzetből áll).

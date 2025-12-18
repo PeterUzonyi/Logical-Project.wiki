@@ -1,14 +1,25 @@
 # PROJECT L JÁTÉKSZABÁLY
 
 ## TARTOZÉKOK:
+* 32 fehér feladvány
+* 20 fekete feladvány
+* 90 alkatrész (10 db mind a 9 formából)
 
 ## A JÁTÉK ÁTTEKINTÉSE
+Feladványokat fogtok megoldani oly módon, hogy az alkatrészeitekkel pontosan kitöltitek a feladvány által megadott területet. A célotok a feladványok teljesítésével a legtöbb pontot szerezni.
 
 ### AZ ALKATRÉSZEK
+Minden játékos csupán két alkatrésszel kezdi a játékot. A játék során további alkatrészekhez juthattok, amelyek segítségével később nehezebb feladványokat tudtok megoldani, amikért több pontot kaphattok majd.
 
 ### A FELADVÁNYOK
+Egy feladvány akkor tekinthető megoldottnak, ha a fehér négyzetekből álló területet sikerült teljesen kitölteni alkatrészekkel. Ekkor az összes alkatrészt visszaveszed, megkapod a jutalmat: pontokat és egy új alkatrészt, majd félreteszed a feladványt.
 
 ## ELŐKÉSZÜLETEK
+* Az összes fehér feladványból állítsatok össze egy fehér feladványpaklit. Ezután állítsátok össze a fekete feladványpaklit a lenti táblázat alapján:
+  <img width="419" height="83" alt="Tablazat" src="https://github.com/user-attachments/assets/6851a9bb-41db-41a1-a49f-a81d55899ffa" />
+* Tegyétek mindkét paklit képpel lefordítva az asztal közepére. Húzzatok mindkét pakliból 4-4 feladványt, és tegyétek azokat képpel felfelé a paklijuk mellé egy-egy sorba.
+* Tegyétek az összes alkatrészt az asztalra, hogy mindenki elérhesse: ez lesz a tartalék.
+* Minden játékos vegyen magához egy 1. és egy 2. szintű alkatrészt a tartalékból (minden alkatrész akkor szintű, ahány kis négyzetből áll).
 
 ## A JÁTÉK MENETE
 A kezdőjátékos kezd, majd a többiek az óramutató járásának irányában kerülnek sorra. Amikor sorra kerülsz, 3 akciót hajthatsz végre. A következő akciók közül választhatsz (egy akciót akár többször is végrehajthatsz):

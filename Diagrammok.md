@@ -6,3 +6,4 @@
 ## Osztály diagram:
 
 ## Felhasználói eset diagram:
+<img width="591" height="681" alt="Eset_diagram" src="https://github.com/user-attachments/assets/8ed7381c-b098-4f62-a4f2-ec0bf933c9a5" />

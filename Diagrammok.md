@@ -43,14 +43,17 @@
 **I WANT TO:** Haladni a játékkal és pontot gyűjteni
 1. **GIVEN** A játékos köre van
 **WHEN** 5 opció közül választ egyet (Új feladvány, új alkatrész, mesterakció, alkatrész lerakása feladványra vagy alkatrész fejlesztése)
-**THEN** Miután a választott akciót végrehajtotta, 
+**THEN** Miután a választott akciót végrehajtotta, újra választania kell ezek közül. Összesen 3-szor választ akciót (lehet ugyanazt az akciót többször is, kivéve a mesterakciót, amit csak egyszer szabad választani) a saját körében.
 2. **GIVEN** A játékos köre van
-**WHEN** Új feladványt választ
-**THEN**
+**WHEN** Új feladványt választ és a játékos előtt 4 db még nem teljesített feladvány van
+**THEN** Akkor a játékos nem választhatja ezt az akciót és mást kell csinálnia
 3. **GIVEN** A játékos köre van
-**WHEN** Új alkatrészt választ
-**THEN**
+**WHEN** Új feladványt választ és a játékos előtt kevesebb, mint 4 db még nem teljesített feladvány van
+**THEN** A középen lévő 4 fekete és 4 fehér feladványok közül választ egyet. A kiválasztott kártya helyére újat fordítunk
 4. **GIVEN** A játékos köre van
+**WHEN** Új alkatrészt választ
+**THEN** 
+5. **GIVEN** A játékos köre van
 **WHEN** Mesterakciót választ
 **THEN**
 5. **GIVEN** A játékos köre van

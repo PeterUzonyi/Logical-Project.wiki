@@ -52,23 +52,23 @@
 **THEN** A középen lévő 4 fekete és 4 fehér feladványok közül választ egyet. A kiválasztott kártya helyére újat fordítunk
 4. **GIVEN** A játékos köre van
 **WHEN** Új alkatrészt választ
-**THEN** 
+**THEN** A játékos alkatrész készlete bővül egy 1-ső szintű alkatrésszel
 5. **GIVEN** A játékos köre van
 **WHEN** Mesterakciót választ
-**THEN**
-5. **GIVEN** A játékos köre van
-**WHEN** Egy alkatrész lerakása egy feladványra opciót választ
-**THEN**
+**THEN** Minden előtte lévő feladványra rá kell raknia egy alkatrészt a saját készletéből
 6. **GIVEN** A játékos köre van
+**WHEN** Egy alkatrész lerakása egy feladványra opciót választ
+**THEN** Egy előtte lévő feladványra rá kell raknia egy alkatrészt a saját készletéből
+7. **GIVEN** A játékos köre van
 **WHEN** Egy alkatrész fejlesztését választja
-**THEN**
+**THEN** 
 
 ### Pont szerzés
 **AS A:** Játékos
 **I WANT TO:** Pontot gyűjteni a győzelemhez
-1. **GIVEN**
-**WHEN**
-**THEN**
+1. **GIVEN** A játékos köre van
+**WHEN** Egy előtte lévő feladványt megold úgy, hogy kitölti az összes szabad fehér négyzetekből álló részt
+**THEN** Az adott feladvány elkerül a játékos elől, visszakapja a rárakott összes alkatrészét. Ezenfelül a feltüntetett pontszám hozzáadódik a jelenlegi pontszámához és megkapja a feltüntetett alkatrészt is.
 2. **GIVEN**
 **WHEN**
 **THEN**

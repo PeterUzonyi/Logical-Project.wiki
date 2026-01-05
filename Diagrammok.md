@@ -62,13 +62,19 @@
 7. **GIVEN** A játékos köre van
 **WHEN** Egy alkatrész fejlesztését választja
 **THEN** Egy meglévő saját alkatrészt visszaadunk a közösbe és egy eggyel magasabb szintűt veszünk el érte a közösből. El lehet venni azonos vagy kisebb szintű alkatrészt is. Ha nincsen egyel magasabb szintű a közös készletben, akkor el lehet venni egy annál is eggyel magasabb szintű alkatrészt.
-
-### Pont szerzés
-**AS A:** Játékos
-**I WANT TO:** Pontot gyűjteni a győzelemhez
-1. **GIVEN** A játékos köre van
+8. **GIVEN** A játékos köre van
 **WHEN** Egy előtte lévő feladványt megold úgy, hogy kitölti az összes szabad fehér négyzetekből álló részt
 **THEN** Az adott feladvány elkerül a játékos elől, visszakapja a rárakott összes alkatrészét. Ezenfelül a feltüntetett pontszám hozzáadódik a jelenlegi pontszámához és megkapja a feltüntetett alkatrészt is.
-2. **GIVEN**
-**WHEN**
-**THEN**
+
+### Játék vége
+**AS A:** Játékos
+**I WANT TO:** Nyerni szeretnék
+1. **GIVEN** Középen van 4 db felfordított fekete feladvány és még 1 db van a pakliban
+**WHEN** Az egyik játékos elvesz még egy fekete feladványt középről
+**THEN** Mindenkinek van még egy utolsó köre. Ezután jön a végső rendrakás köre.
+2. **GIVEN** Végső rendrakás köre, ez az utolsó utáni kör. Ilyenkor lehet teljesíteni még be nem fejezett, a játékos előtt lévő feladványokat, 
+**WHEN** Az adott játékos a saját alkatrész készletéből lerakhat annyi alkatrészt az előtte lévő feladványokra, amennyit szeretne, de minden lerakott alkatrészért 1 pont levonás jár
+**THEN** Az így teljesített feladványokért járó pontszám is hozzáadódik a játékos összpontszámához
+3. **GIVEN** A végső rendrakás köre is lement
+**WHEN** A legmagasabb pontszámmal rendelkező játékos megnyeri a játékot és megjelenik egy "Kilépés" gomb, ha erre rákattintunk
+**THEN** Mindenki visszakerül a kezdő menübe

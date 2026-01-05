@@ -1,9 +1,45 @@
 ## Szoftver architektúra:
 <img width="381" height="161" alt="kép" src="https://github.com/user-attachments/assets/c7e4a11e-1793-4722-a624-14528ddbf873" />
 
-## Felhasználói történet diagram:
-
 ## Osztály diagram:
+
 
 ## Felhasználói eset diagram:
 <img width="591" height="681" alt="Eset_diagram" src="https://github.com/user-attachments/assets/8ed7381c-b098-4f62-a4f2-ec0bf933c9a5" />
+
+
+## Felhasználói történet:
+
+### Új játék indítása:
+**AS A:** Játékos
+**I WANT TO:** Elszeretnék indítani egy új játékot
+1. **GIVEN** A játék fut és a főmenüben vagyunk
+**WHEN** Rákattintunk a "Start" gombra
+**THEN** Tudunk online vagy local játékot játszani, egyiket ki kell választani
+2. **GIVEN** Választani kell a local vagy online játék között
+**WHEN** Rákattintunk a local-ra
+**THEN** Meg tudjuk adni a játékosok számát (2-4)
+3. **GIVEN** A local játékhoz beállítottuk a játékosok számát
+**WHEN** Rákattintunk a "Start Game" gombra
+**THEN** A játék elkezdődik
+4. **GIVEN** Választani kell a local vagy online játék között
+**WHEN** Rákattintunk az online-ra
+**THEN** Tudunk létrehozni új szobát vagy csatlakozni egy már meglévőbe
+5. **GIVEN** Létre tudunk hozni új szobát vagy csatlakozni egy már meglévőbe
+**WHEN** Rákattintunk a "Csatlakozás" gombra
+**THEN** Tudunk választani a már létrehozott online szobák közül, hogy melyikbe szeretnénk csatlakozni
+6. **GIVEN** Választhatunk a szobák közül
+**WHEN** Választunk egyet
+**THEN** El fogjuk tudni indítani a játékot
+7. **GIVEN** Létre tudunk hozni új szobát vagy csatlakozni egy már meglévőbe
+**WHEN** Rákattintunk az "Új szoba létrehozása" gombra
+**THEN** Be tudjuk állítani a játék tulajdonságait
+8. **GIVEN** Be tudjuk állítani a játék tulajdonságait
+**WHEN** Amikor beállítunk minden szükséges paramétert (játékosok száma, szoba neve) és van annyi játékos a szobában amennyi a játékosok száma
+**THEN** El tudjuk indítani a játékot a "Start Game" gombbal
+9. **GIVEN**
+**WHEN**
+**THEN**
+7. **GIVEN**
+**WHEN**
+**THEN**

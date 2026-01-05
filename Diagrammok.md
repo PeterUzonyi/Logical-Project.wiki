@@ -61,7 +61,7 @@
 **THEN** Egy előtte lévő feladványra rá kell raknia egy alkatrészt a saját készletéből
 7. **GIVEN** A játékos köre van
 **WHEN** Egy alkatrész fejlesztését választja
-**THEN** 
+**THEN** Egy meglévő saját alkatrészt visszaadunk a közösbe és egy eggyel magasabb szintűt veszünk el érte a közösből. El lehet venni azonos vagy kisebb szintű alkatrészt is. Ha nincsen egyel magasabb szintű a közös készletben, akkor el lehet venni egy annál is eggyel magasabb szintű alkatrészt.
 
 ### Pont szerzés
 **AS A:** Játékos

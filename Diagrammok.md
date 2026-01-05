@@ -37,9 +37,35 @@
 8. **GIVEN** Be tudjuk állítani a játék tulajdonságait
 **WHEN** Amikor beállítunk minden szükséges paramétert (játékosok száma, szoba neve) és van annyi játékos a szobában amennyi a játékosok száma
 **THEN** El tudjuk indítani a játékot a "Start Game" gombbal
-9. **GIVEN**
+
+### A játékos köre van
+**AS A:** Játékos
+**I WANT TO:** Haladni a játékkal és pontot gyűjteni
+1. **GIVEN** A játékos köre van
+**WHEN** 5 opció közül választ egyet (Új feladvány, új alkatrész, mesterakció, alkatrész lerakása feladványra vagy alkatrész fejlesztése)
+**THEN** Miután a választott akciót végrehajtotta, 
+2. **GIVEN** A játékos köre van
+**WHEN** Új feladványt választ
+**THEN**
+3. **GIVEN** A játékos köre van
+**WHEN** Új alkatrészt választ
+**THEN**
+4. **GIVEN** A játékos köre van
+**WHEN** Mesterakciót választ
+**THEN**
+5. **GIVEN** A játékos köre van
+**WHEN** Egy alkatrész lerakása egy feladványra opciót választ
+**THEN**
+6. **GIVEN** A játékos köre van
+**WHEN** Egy alkatrész fejlesztését választja
+**THEN**
+
+### Pont szerzés
+**AS A:** Játékos
+**I WANT TO:** Pontot gyűjteni a győzelemhez
+1. **GIVEN**
 **WHEN**
 **THEN**
-7. **GIVEN**
+2. **GIVEN**
 **WHEN**
 **THEN**

@@ -5,8 +5,7 @@
 
 
 ## Felhasználói eset diagram:
-<img width="591" height="681" alt="Eset_diagram" src="https://github.com/user-attachments/assets/8ed7381c-b098-4f62-a4f2-ec0bf933c9a5" />
-
+<img width="591" height="831" alt="Eset_diagram" src="https://github.com/user-attachments/assets/1ee2a4d1-5bd9-47bb-81ac-15310e22cec9" />
 
 ## Felhasználói történet:
 

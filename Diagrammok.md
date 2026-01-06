@@ -2,7 +2,7 @@
 <img width="381" height="161" alt="kép" src="https://github.com/user-attachments/assets/c7e4a11e-1793-4722-a624-14528ddbf873" />
 
 ## Osztály diagram:
-
+<img width="1881" height="1591" alt="Osztály_diagram" src="https://github.com/user-attachments/assets/38ee98ee-616d-40f5-a6eb-ce8f94358556" />
 
 ## Felhasználói eset diagram:
 <img width="591" height="831" alt="Eset_diagram" src="https://github.com/user-attachments/assets/1ee2a4d1-5bd9-47bb-81ac-15310e22cec9" />

@@ -4,8 +4,10 @@
 ## Osztály diagram:
 <img width="1881" height="1591" alt="Osztály_diagram" src="https://github.com/user-attachments/assets/38ee98ee-616d-40f5-a6eb-ce8f94358556" />
 
+
 ## Felhasználói eset diagram:
-<img width="591" height="831" alt="Eset_diagram" src="https://github.com/user-attachments/assets/1ee2a4d1-5bd9-47bb-81ac-15310e22cec9" />
+<img width="591" height="1121" alt="Eset_diagram" src="https://github.com/user-attachments/assets/66dc8e32-cddf-4153-a76a-6e8a1cdd5de0" />
+
 
 ## Felhasználói történet:
 
